@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>FELP-TO — modelos de site</title>
+<style>
+  :root {
+    --navy: #17346B;
+    --paper: #F4F6FA;
+    --logo-paper: #FBF9F5;
+    --ink: #14213D;
+    --muted: #3D4A63;
+    --rule: #D5DCE8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Segoe UI", system-ui, -apple-system, Roboto, sans-serif;
+    color: var(--ink);
+    background: #fff;
+    line-height: 1.5;
+  }
+  main { max-width: 1080px; margin: 0 auto; padding: 40px 20px 80px; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 8px; color: var(--navy); }
+  h2 { font-size: 1.3rem; margin: 56px 0 6px; color: var(--navy); }
+  p { margin: 0 0 16px; max-width: 68ch; }
+  a { color: var(--navy); }
+  a:focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; }
+
+  .modelos { list-style: none; padding: 0; margin: 20px 0 0; display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+  .modelos a { display: block; height: 100%; padding: 20px; border: 2px solid var(--navy); border-radius: 10px; text-decoration: none; }
+  .modelos a:hover { background: var(--paper); }
+  .modelos strong { display: block; font-size: 1.15rem; margin-bottom: 6px; }
+  .modelos span { color: var(--muted); }
+
+  figure { margin: 20px 0 0; border: 1px solid var(--rule); border-radius: 10px; overflow: hidden; }
+  .logotipo { display: grid; place-items: center; padding: 18px; background: var(--logo-paper); }
+  .logotipo img { max-width: 100%; max-height: 300px; }
+  figcaption { padding: 12px 16px; border-top: 1px solid var(--rule); font-size: .95rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>FELP-TO: modelos de site</h1>
+  <p>Seis propostas de página inicial para escolher. Os textos, datas e nomes dentro dos modelos são exemplos.</p>
+
+  <h2>Modelos de site</h2>
+  <p>Abra cada um no computador e no celular. As seções e o conteúdo de exemplo são os mesmos; mudam o desenho e a frase de abertura, que faz parte de cada conceito.</p>
+  <ul class="modelos">
+    <li><a href="mockups/01-vidro-e-sol.html"><strong>1. Vidro &amp; Sol</strong><span>Fundo azul-noite, o sol do Tocantins ao fundo e painéis de vidro fosco.</span></a></li>
+    <li><a href="mockups/02-plataforma.html"><strong>2. Plataforma</strong><span>Inspirado no placar de competição: tentativas, luzes dos árbitros e cores das anilhas.</span></a></li>
+    <li><a href="mockups/03-sol-do-cerrado.html"><strong>3. Sol do Cerrado</strong><span>Claro e institucional, construído sobre a faixa diagonal da bandeira.</span></a></li>
+    <li><a href="mockups/04-ferro.html"><strong>4. Ferro</strong><span>Pesado e direto: blocos sólidos, letras largas e uma anilha gigante na abertura.</span></a></li>
+    <li><a href="mockups/05-aco.html"><strong>5. Aço</strong><span>Sóbrio e forte: grafite, aço, um único detalhe em vermelho e fotografia em preto e branco.</span></a></li>
+    <li><a href="mockups/06-vitrine.html"><strong>6. Vitrine</strong><span>No estilo do site da Apple: menu fino e translúcido, títulos centralizados, blocos claros e pretos e fotos grandes.</span></a></li>
+    <li><a href="mockups/06-vitrine-v2.html"><strong>6 (v2). Vitrine, menu escuro e botões de vidro</strong><span>Igual ao modelo 6, com a barra do menu escura e translúcida sobre a foto de abertura e os botões em vidro azul translúcido.</span></a></li>
+  </ul>
+
+  <h2>Logotipo</h2>
+  <figure>
+    <div class="logotipo"><img src="logos/felp-to-original.webp" alt="Logotipo da FELP-TO: escudo laranja, sol, atleta com a barra no alto, nome em arco e faixa com o ano"></div>
+    <figcaption>O logotipo da federação, usado em todos os modelos.</figcaption>
+  </figure>
+</main>
+</body>
+</html>
